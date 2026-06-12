@@ -2,9 +2,9 @@
 
 Manage the Notion job application tracker.
 
-## Notion database ID
+## Notion database
 
-`19034698-40e8-4a07-937f-a4613a1457d4`
+Use `mcp__claude_ai_Notion__notion-search` to find the user's "Job Applications" database if not already known. If no database ID is on hand, run `setup` first.
 
 Schema: **Name** (title) | **Company** | **Role** | **Status** (Exploring → Applied → Phone Screen → Interview → Offer → Rejected/Withdrawn) | **URL** | **Date Applied** | **Source** | **Notes**
 

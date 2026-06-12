@@ -6,7 +6,7 @@ Produce a company cheat sheet in under 5 minutes.
 
 ### 1. Load context
 
-Fetch `mcp__claude_ai_Google_Drive__read_file_content` on ID `1XqHyizJqXic1Ud8gnclzJL2FGNQ-qi5W1RxaHkfL6TY` (gary_meyer_job_search_summary.md). Use Gary's domain experience and specializations to make the "Smart questions to ask" section and red flag analysis more specific to his background.
+If the user has a job search context document, read it now. Use their domain experience and specializations to make the "Smart questions to ask" section and red flag analysis more specific to their background.
 
 ### 2. Identify the company
 

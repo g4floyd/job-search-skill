@@ -1,6 +1,6 @@
 ---
 name: job
-description: Personal job search suite — search for roles, analyze fit, tailor resume bullets, write cover letters, research companies, prep for interviews, manage LinkedIn presence, track applications, and update your context doc. Use when user mentions job hunting, applying for jobs, interview prep, LinkedIn, or job tracking. Subcommands: setup, discover, analyze, tailor-resume, write-cover-letter, research, interview, linkedin, track, update-context.
+description: Job search suite — search for roles, analyze fit, tailor resume bullets, write cover letters, research companies, prep for interviews, manage LinkedIn presence, track applications, and update your context doc. Use when user mentions job hunting, applying for jobs, interview prep, LinkedIn, or job tracking. Subcommands: setup, discover, analyze, tailor-resume, write-cover-letter, research, interview, linkedin, track, update-context.
 triggers:
   - /job
   - /job setup
@@ -17,7 +17,7 @@ triggers:
 
 # /job
 
-Personal job search suite. One skill, ten subcommands.
+Job search suite. One skill, ten subcommands.
 
 ## Subcommand routing
 

@@ -8,13 +8,13 @@ Run `/job analyze` first if you haven't already thought through fit and position
 
 ### 1. Load context documents
 
-Fetch these from Google Drive before doing anything else:
+Before doing anything else, load the user's job search materials:
 
-- **Background + positioning** — `mcp__claude_ai_Google_Drive__read_file_content` on ID `1XqHyizJqXic1Ud8gnclzJL2FGNQ-qi5W1RxaHkfL6TY` (gary_meyer_job_search_summary.md)
-- **Resume** — `mcp__claude_ai_Google_Drive__download_file_content` on ID `15jxym2C7kGlrym4wnNN8m3MxKsCuG6G8` (Senior PD Resume)
-- **Recommendation letter** — `mcp__claude_ai_Google_Drive__read_file_content` on ID `15P4_TF2NMemaNvU8Tuk04ys2j_5QLf_Qb0ueZt6tzr0` (for proof points)
+- **Background + positioning** — ask the user for their context doc (Google Drive link, Notion page, or paste), or check if it's already in the conversation
+- **Resume** — ask the user to share their resume if not already in context (Google Drive link or paste)
+- **Any recommendation letters or proof points** — if available, use for supporting claims
 
-Do not ask the user to paste their resume. Use the Drive version.
+Do not proceed without at least a resume and some sense of the user's background.
 
 ### 2. Get the strategy brief and job posting
 
@@ -25,7 +25,7 @@ If not, ask for a job URL or pasted job description. If a URL is provided, call 
 - **Hard requirements** (must-have skills, tools, years of experience)
 - **Keywords** that should appear in the resume for ATS matching
 - **What they're really hiring for** (the one-sentence core of the role)
-- **Positioning angle** — which version of Gary's background leads
+- **Positioning angle** — which version of the user's background leads
 
 If there's no strategy brief, ask: "Do you want to think through the positioning first with `/job analyze`, or should I proceed with my own read of the role?"
 

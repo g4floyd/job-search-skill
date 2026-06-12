@@ -6,10 +6,10 @@ Build a tailored prep kit for one interview.
 
 ### 1. Load context documents
 
-Fetch these before building the prep kit:
+Fetch the user's job search materials before building the prep kit:
 
-- **Background + key stories** — `mcp__claude_ai_Google_Drive__read_file_content` on ID `1XqHyizJqXic1Ud8gnclzJL2FGNQ-qi5W1RxaHkfL6TY` (gary_meyer_job_search_summary.md). The "Key Stories & Proof Points" section has pre-built STAR narratives for Truist, IQVIA, Relias, and Practichem — use these directly when building the answer guide.
-- **Recommendation letter** — `mcp__claude_ai_Google_Drive__read_file_content` on ID `15P4_TF2NMemaNvU8Tuk04ys2j_5QLf_Qb0ueZt6tzr0`. Mine for specific praise and proof points that can be cited verbally.
+- **Background + key stories** — ask the user for their context doc (Google Drive link, Notion page, or paste), or check if it's already in the conversation. Look for pre-built STAR narratives and use them directly when building the answer guide.
+- **Any recommendation letters** — if available, mine for specific praise and proof points that can be cited verbally.
 
 ### 2. Gather context
 

@@ -6,7 +6,9 @@ Search Indeed → score matches → log to Notion.
 
 ### 1. Load context
 
-Fetch `mcp__claude_ai_Google_Drive__read_file_content` on ID `1XqHyizJqXic1Ud8gnclzJL2FGNQ-qi5W1RxaHkfL6TY` (gary_meyer_job_search_summary.md). Use the "Role & Positioning" and search criteria sections to pre-fill defaults so you ask fewer questions.
+If the user has a job search context document (Google Drive or pasted), read it now. Use the "Role & Positioning" and search criteria sections to pre-fill defaults so you ask fewer questions.
+
+If no context doc is available, proceed to step 2 and ask directly.
 
 ### 2. Gather search criteria
 
